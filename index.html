@@ -476,5 +476,18 @@ var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
 document.querySelectorAll('.cst').forEach(function(c){if(!io||c.closest('.l2cf')){c.classList.add('in');return;}io.observe(c);c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px');});});
 document.querySelectorAll('.lp-count').forEach(function(c){if(io)io.observe(c);});
 })();</script>
+<style id="rot-pen">
+.rot{font-style:italic}
+.rot>span{position:relative;display:inline-block;white-space:nowrap;padding-right:.08em}
+.rot>span::after{content:'';position:absolute;left:-2%;right:-2%;bottom:-.16em;height:.36em;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20200%2022%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M3%2015%20C%2045%207%2C%20110%205%2C%20197%2010%20M%2030%2018%20C%2080%2013%2C%20140%2012%2C%20185%2015%27%20fill%3D%27none%27%20stroke%3D%27%23FFD36E%27%20stroke-width%3D%273.2%27%20stroke-linecap%3D%27round%27/%3E%3C/svg%3E") no-repeat center/100% 100%;pointer-events:none;clip-path:inset(0 0 0 0)}
+.rot>span.r-in::after{animation:rotpen .7s cubic-bezier(.65,0,.35,1) .12s both}
+.rot>span.r-out::after{opacity:0;transition:opacity .2s}
+@keyframes rotpen{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.hb-left{min-width:0}
+@media(prefers-reduced-motion:reduce){.rot>span.r-in::after{animation:none}}
+</style>
+<script id="rot-fit">(function(){function fit(){document.querySelectorAll('.rot:not(.rot-l)').forEach(function(r){var sp=r.firstElementChild;if(!sp)return;r.style.fontSize='';var en=(document.documentElement.lang||'').indexOf('en')===0;var w=(en&&r.dataset.wEn?r.dataset.wEn:r.dataset.w).split('|'),mx=0;w.forEach(function(t){var m=document.createElement('span');m.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-style:italic';m.textContent=t;r.appendChild(m);mx=Math.max(mx,m.getBoundingClientRect().width);m.remove();});var av=r.clientWidth;if(mx>av&&av>0){r.style.fontSize=(Math.floor(av/mx*100)/100)+'em';}});}
+function run(){fit();window.dispatchEvent(new Event('resize'));}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();if(document.fonts)document.fonts.ready.then(run);var t;window.addEventListener('resize',function(e){if(e.isTrusted){clearTimeout(t);t=setTimeout(run,150);}});})();</script>
 </body>
 </html>
