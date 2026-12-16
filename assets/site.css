@@ -98,7 +98,7 @@ section{scroll-margin-top:20px}
 .num span{font-size:12.5px;color:var(--muted)}
 .case .more{margin-top:auto;padding-top:20px;font-size:14px;font-weight:700}
 .case .more .arr{color:var(--blue)}
-.reviews{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.reviews{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .review{padding:24px;background:linear-gradient(145deg,var(--surface),#0B0D14);border:1px solid var(--line);border-radius:16px}
 .review .stars{color:var(--star);letter-spacing:2px;font-size:15px}
 .review blockquote{margin-top:10px;font-size:16px;line-height:1.6;color:#e3e6eb}
