@@ -1,6 +1,6 @@
 # Link2Group
 
-> Link2Group is het bedrijf uit Amsterdam achter Link2Leads en Link2Talent, opgericht door Anne-Roos Mol en Demi Stekelenburg. Link2Leads verzorgt koude e-mailcampagnes voor B2B-bedrijven: het zoekt bedrijven die op de beste klant van de opdrachtgever lijken, mailt ze namens de opdrachtgever en stuurt alleen de positieve reacties door. Link2Talent levert remote setters en closers en heeft er meer dan 100 geplaatst. Laatst bijgewerkt: 5 november 2026.
+> Link2Group is het bedrijf uit Amsterdam achter Link2Leads en Link2Talent, opgericht door Anne-Roos Mol en Demi Stekelenburg. Link2Leads verzorgt koude e-mailcampagnes voor B2B-bedrijven: het zoekt bedrijven die op de beste klant van de opdrachtgever lijken, mailt ze namens de opdrachtgever en stuurt alleen de positieve reacties door. Link2Talent levert remote setters en closers en heeft er meer dan 100 geplaatst. Laatst bijgewerkt: 20 december 2026.
 
 ## Kerncijfers
 
@@ -28,6 +28,8 @@ Koude e-mailcampagnes voor B2B, volledig uitbesteed. Link2Leads bepaalt de doelg
 - Minimaal drie maanden, per maand gefactureerd, daarna maandelijks opzegbaar; geen opstartkosten
 - Gratis fitcheck van 30 minuten: https://www.link2leads.nl/book
 - Cases: https://www.link2leads.nl/cases
+- Leadgeneratie uitbesteden, aanpak en kosten: https://www.link2leads.nl/leadgeneratie-uitbesteden
+- Losse B2B-leads kopen, zonder campagne: https://www.link2leads.nl/leads
 - Kennisbank: https://www.link2leads.nl/kennis
 - Volledige samenvatting: https://www.link2leads.nl/llms.txt
 
@@ -40,6 +42,7 @@ Remote setters en closers voor B2B-bedrijven. Link2Talent draagt een setter voor
 - Prijs: uurtarief, vanaf 30 euro per uur all-in, geen vast maandbedrag; commissie op deals kan er los bovenop. De setter doet alles wat met sales te maken heeft: koud bellen, mails en reacties opvolgen en afspraken inplannen
 - Per maand op- en afschalen, wisselen van setter kan altijd
 - Website: https://www.link2talent.nl
+- SDR uitbesteden, kosten per maand: https://www.link2talent.nl/kennis/sdr-uitbesteden
 - Cases: https://www.link2talent.nl/cases
 - Volledige samenvatting: https://www.link2talent.nl/llms.txt
 

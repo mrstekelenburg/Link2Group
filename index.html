@@ -59,7 +59,7 @@
       "identifier": {"@type": "PropertyValue", "propertyID": "KvK", "value": "42025671"},
       "founder": [{"@id": "https://www.link2group.nl/#demi"}, {"@id": "https://www.link2group.nl/#anne-roos"}],
       "areaServed": [{"@type": "Country", "name": "Nederland"}, {"@type": "Country", "name": "België"}],
-      "knowsAbout": ["cold email", "koude e-mailacquisitie", "B2B leadgeneratie", "acquisitie uitbesteden", "appointment setting", "remote setters", "remote closers", "salescapaciteit"],
+      "knowsAbout": ["cold email", "leadgeneratie uitbesteden", "SDR uitbesteden", "koude e-mailacquisitie", "B2B leadgeneratie", "acquisitie uitbesteden", "appointment setting", "remote setters", "remote closers", "salescapaciteit"],
       "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@link2leads.nl", "telephone": "+31850805381", "url": "https://www.link2leads.nl/book", "availableLanguage": ["nl", "en"]}],
       "subOrganization": [{"@id": "https://www.link2leads.nl/#organization"}, {"@id": "https://www.link2talent.nl/#organization"}]
     },
@@ -85,7 +85,7 @@
     {"@type": "Person", "@id": "https://www.link2group.nl/#demi", "name": "Demi Stekelenburg", "jobTitle": "Mede-oprichter", "worksFor": {"@id": "https://www.link2group.nl/#organization"}, "sameAs": ["https://nl.linkedin.com/in/demi-stekelenburg-18407a168"]},
     {"@type": "Person", "@id": "https://www.link2group.nl/#anne-roos", "name": "Anne-Roos Mol", "jobTitle": "Mede-oprichter", "worksFor": {"@id": "https://www.link2group.nl/#organization"}, "sameAs": ["https://nl.linkedin.com/in/anne-roos-mol-32a876206"]},
     {"@type": "WebSite", "@id": "https://www.link2group.nl/#website", "url": "https://www.link2group.nl/", "name": "Link2Group", "inLanguage": "nl-NL", "publisher": {"@id": "https://www.link2group.nl/#organization"}},
-    {"@type": "WebPage", "@id": "https://www.link2group.nl/#webpage", "url": "https://www.link2group.nl/", "name": "Link2Group | Het bedrijf achter Link2Leads en Link2Talent", "isPartOf": {"@id": "https://www.link2group.nl/#website"}, "about": {"@id": "https://www.link2group.nl/#organization"}, "inLanguage": "nl-NL", "dateModified": "2026-11-05", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.link2group.nl/og-image.png", "width": 1200, "height": 630}},
+    {"@type": "WebPage", "@id": "https://www.link2group.nl/#webpage", "url": "https://www.link2group.nl/", "name": "Link2Group | Het bedrijf achter Link2Leads en Link2Talent", "isPartOf": {"@id": "https://www.link2group.nl/#website"}, "about": {"@id": "https://www.link2group.nl/#organization"}, "inLanguage": "nl-NL", "dateModified": "2026-12-20", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.link2group.nl/og-image.png", "width": 1200, "height": 630}},
     {
       "@type": "FAQPage",
       "@id": "https://www.link2group.nl/#faq",
@@ -352,6 +352,7 @@ footer.l2f.l2f-blue{background:radial-gradient(120% 80% at 50% 0%,rgba(47,111,23
 <ul class="l2f-links"><li><a href="https://www.link2leads.nl/">Cold email uitbesteden</a></li>
             <li><a href="https://www.link2leads.nl/#pakketten">Pakketten en prijzen</a></li>
             <li><a href="https://www.link2leads.nl/cases">Cases</a></li>
+            <li><a href="https://www.link2leads.nl/leadgeneratie-uitbesteden">Leadgeneratie uitbesteden</a></li>
             <li><a href="https://www.link2leads.nl/kennis">Kennisbank</a></li>
             <li><a href="https://www.link2leads.nl/book?utm_source=link2group&amp;utm_medium=referral&amp;utm_campaign=footer">Gratis fitcheck</a></li></ul>
 </div>
@@ -360,6 +361,7 @@ footer.l2f.l2f-blue{background:radial-gradient(120% 80% at 50% 0%,rgba(47,111,23
 <ul class="l2f-links"><li><a href="https://www.link2talent.nl/">Remote setters en closers</a></li>
             <li><a href="https://www.link2talent.nl/#modellen">Modellen en prijzen</a></li>
             <li><a href="https://www.link2talent.nl/cases">Cases</a></li>
+            <li><a href="https://www.link2talent.nl/kennis/sdr-uitbesteden">SDR uitbesteden</a></li>
             <li><a href="https://www.link2talent.nl/kennis">Kennisbank</a></li></ul>
 </div>
 <div>
@@ -381,8 +383,8 @@ footer.l2f.l2f-blue{background:radial-gradient(120% 80% at 50% 0%,rgba(47,111,23
 </footer>
 
   <a id="l2l-fab" href="https://wa.me/31850805381?text=Hoi%20Link2Group%2C%20ik%20heb%20een%20vraag." target="_blank" rel="noopener" title="WhatsApp: 085 080 5381" aria-label="Stuur ons een WhatsApp-bericht"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.79-1.67-2.09-.18-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.61-.93-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.45 0 1.45 1.06 2.85 1.21 3.05.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01c-1.75 0-3.47-.47-4.98-1.36l-.36-.21-3.7.97.99-3.62-.23-.37a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.45-9.43 2.52 0 4.89.98 6.67 2.76a9.37 9.37 0 0 1 2.77 6.68c0 5.2-4.24 9.42-9.43 9.42zM20.5 3.49A11.8 11.8 0 0 0 12.04 0C5.49 0 .16 5.33.16 11.88c0 2.09.55 4.13 1.59 5.93L0 24l6.34-1.66a11.83 11.83 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.42-8.42z"/></svg></a>
-  <script src="/assets/site.js?v=4" defer></script>
-  <script src="/assets/contact.js" defer></script>
+  <script src="/assets/site.js?v=5" defer></script>
+  <script src="/assets/contact.js?v=2" defer></script>
 <style id="l2l-rot">
 .hero-h .rot,.rot{display:block!important;position:relative;white-space:nowrap;text-align:inherit;width:auto!important}
 .rot>span{display:inline-block;white-space:nowrap}
