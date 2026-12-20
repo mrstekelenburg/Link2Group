@@ -49,6 +49,7 @@
         if (r.ok && r.d.ok) {
           f.reset();
           show('ok', T.ok);
+          if (window.l2gTel) window.l2gTel('contact');
           btn.textContent = T.done;
         } else {
           show('err', (r.d && r.d.error) || T.fail);

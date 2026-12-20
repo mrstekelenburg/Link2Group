@@ -159,4 +159,37 @@
     setMenu(false);
     if (lw) { lw.classList.remove('open'); lt.setAttribute('aria-expanded', 'false'); }
   });
+
+  /* 6. Anonieme teller: hoeveel bezoekers doorklikken naar Link2Leads of Link2Talent.
+     Geen cookie en niets opgeslagen in de browser. Zie api/teller.js. */
+  var geteld = {};
+  window.l2gTel = function (stap) {
+    if (geteld[stap] || !/(^|\.)link2group\.nl$/.test(location.hostname) || navigator.webdriver) return;
+    geteld[stap] = true;
+    try {
+      var bron = new URLSearchParams(location.search).get('utm_source') || '';
+      if (!bron && document.referrer) bron = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (/(^|\.)link2group\.nl$/.test(bron)) bron = 'eigen-site';
+      fetch('/api/teller', {
+        method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ stap: stap, pad: location.pathname, bron: bron, apparaat: window.innerWidth <= 760 ? 'mobiel' : 'desktop' })
+      }).catch(function () {});
+    } catch (e) {}
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.href;
+    if (/link2leads\.(nl|co)\/book/.test(h)) window.l2gTel('fitcheckknop');
+    else if (/\/\/(www\.)?link2leads\.(nl|co)\//.test(h)) window.l2gTel('naar_link2leads');
+    else if (/\/\/(www\.)?link2talent\.nl\//.test(h)) window.l2gTel('naar_link2talent');
+    else if (/\/\/wa\.me\//.test(h)) window.l2gTel('whatsapp');
+  }, true);
+
+  /* 7. Vercel Web Analytics: cookieloos, bezoekers per pagina en per verwijzer. */
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  var va = document.createElement('script');
+  va.defer = true;
+  va.src = '/_vercel/insights/script.js';
+  document.head.appendChild(va);
 })();
